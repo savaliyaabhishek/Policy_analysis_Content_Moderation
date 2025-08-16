@@ -1,0 +1,6 @@
+Cluster 0: account, twitter, follow, user, automate, application, update, rule, follower, post
+Cluster 1: account, twitter, follow, user, information, automate, report, copyright, application, rule
+Cluster 2: twitter, account, user, tweet, information, content, rule, policy, automate, follow
+Cluster 3: account, content, user, twitter, service, number, purpose, use, spamme, publish
+Cluster 4: policy, report, content, account, include, information, twitter, tweet, violation, select
+Cluster 5: account, twitter, user, service, content, number, use, follower, update, spam

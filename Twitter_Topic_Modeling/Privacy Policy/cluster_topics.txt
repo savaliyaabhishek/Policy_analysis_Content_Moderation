@@ -1,0 +1,6 @@
+Cluster 0: information, service, twitter, account, use, privacy, provide, datum, user, policy
+Cluster 1: twitter, information, service, datum, use, account, content, privacy, share, personal
+Cluster 2: information, service, twitter, use, account, provide, policy, privacy, datum, tweet
+Cluster 3: identiﬁable, personally, site, information, service, privacy, twitter, cookie, provide, use
+Cluster 4: information, twitter, service, account, use, privacy, user, tweet, content, device
+Cluster 5: information, service, twitter, policy, privacy, use, provide, tweet, public, cookie

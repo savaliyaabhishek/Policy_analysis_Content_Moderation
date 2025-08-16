@@ -1,0 +1,6 @@
+Cluster 0: information, facebook, privacy, use, user, share, friend, site, service, application
+Cluster 1: information, product, facebook, instagram, use, share, provide, service, include, device
+Cluster 2: information, facebook, site, privacy, web, use, personal, user, collect, policy
+Cluster 3: facebook, information, timeline, friend, application, story, use, public, like, share
+Cluster 4: information, facebook, share, privacy, use, application, user, page, setting, help
+Cluster 5: thefacebook, information, site, user, privacy, web, use, collect, cookie, policy

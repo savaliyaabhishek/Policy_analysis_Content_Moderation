@@ -1,0 +1,6 @@
+Cluster 0: product, facebook, use, term, content, service, community, share, people, example
+Cluster 1: facebook, application, content, use, statement, user, information, datum, platform, include
+Cluster 2: site, use, company, service, web, facebook, content, member, term, user
+Cluster 3: thefacebook, member, web, site, service, use, agreement, profile, membership, proprietary
+Cluster 4: facebook, service, gift, user, use, connect, right, content, application, material
+Cluster 5: facebook, application, use, content, user, statement, information, datum, include, platform

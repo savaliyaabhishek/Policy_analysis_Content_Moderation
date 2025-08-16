@@ -1,0 +1,6 @@
+Cluster 0: facebook, people, content, share, remove, report, community, harm, page, world
+Cluster 1: content, people, include, sexual, violence, context, individual, person, activity, depict
+Cluster 2: content, people, sexual, person, include, individual, post, image, share, animal
+Cluster 3: people, content, facebook, share, remove, community, sexual, thing, public, report
+Cluster 4: facebook, content, conduct, use, code, post, share, user, friend, video
+Cluster 5: content, people, include, sexual, self, depict, suicide, context, person, activity
